@@ -1,2 +1,11 @@
 buoc,tu,den,truong,vi_tri_den,ben_nhan,ghi_chu
-A1,app_tai_xe,kho_tai_xe,thoi_diem_quet,VN,CASECO,"Ví dụ: sửa, thêm trường, rồi viết tiếp các mũi tên còn lại"
+B1,app_tai_xe,facecheck_sg,anh_khuon_mat,NUOC_NGOAI,BEN_XU_LY,
+B1b,kho_tai_xe,facecheck_sg,anh_cccd,NUOC_NGOAI,BEN_XU_LY,ảnh CCCD lưu từ lúc tuyển nằm trong kho chứ không nằm trên điện thoại; hiện đang gửi mỗi ca dù chỉ cần một lần lúc đăng ký
+B2,facecheck_sg,kho_tai_xe,vector_khuon_mat;ket_qua_khop,VN,CASECO,
+B3,app_tai_xe,kho_tai_xe,tai_xe_id;anh_khuon_mat;thoi_diem_quet;toa_do_gps;toc_do;gia_toc,VN,CASECO,"Phần FaceCheck gồm ảnh khuôn mặt và thời điểm quét. Phần SafeScore gồm GPS, tốc độ, gia tốc, và đẩy về kho 5 phút một lần."
+B4,kho_tai_xe,mo_hinh_diem,tai_xe_id;toa_do_gps;toc_do;gia_toc,VN,CASECO,GPS đi vào mô hình vì điểm an toàn có thể cần biết đoạn đường để so với giới hạn tốc độ. Lỗi ở đây là GPS được thu cả khi tài xế không chở khách.
+B5,mo_hinh_diem,xep_chuyen,tai_xe_id;diem_an_toan;muc_uu_tien,VN,CASECO,Hệ thống xếp chuyến dùng điểm để đặt muc_uu_tien. Đây là quyết định tự động ảnh hưởng tới thu nhập của tài xế.
+B6,mo_hinh_diem,bo_phan_thuong,tai_xe_id;ho_ten;diem_an_toan,VN,CASECO,Bộ phận Thưởng và kỷ luật là bộ phận nội bộ của CaseCo. Họ cần ho_ten để biết thưởng hoặc phạt ai.
+B7,kho_tai_xe,sao_luu_sg,tai_xe_id;ho_ten;so_dien_thoai;anh_khuon_mat;vector_khuon_mat;anh_cccd;ket_qua_khop;thoi_diem_quet;toa_do_gps;toc_do;gia_toc;diem_an_toan;muc_uu_tien,NUOC_NGOAI,BEN_XU_LY,"Kho được sao lưu nguyên kho sang Singapore, nên mang theo mọi trường kho đang giữ. Giả định ảnh CCCD lưu từ lúc tuyển cũng nằm trong kho; nếu không thì bỏ anh_cccd. Nhà cung cấp đám mây làm theo hợp đồng."
+B8,app_tai_xe,sdk_ben_thu_ba,danh_ba_dien_thoai;danh_sach_ung_dung,NUOC_NGOAI,BEN_THU_BA,Đặc tả không nêu nơi đặt máy chủ và mục đích của SDK; giả định theo kịch bản xấu nhất là ở nước ngoài và SDK dùng dữ liệu cho mục đích của chính họ; cần xác minh với nhà cung cấp SDK
+B9,facecheck_sg,facecheck_cai_thien_mo_hinh,anh_khuon_mat,NUOC_NGOAI,BEN_THU_BA,"FaceCheck gọi là ảnh ""đã ẩn danh hóa"" nhưng ảnh khuôn mặt vẫn nhận ra được người nên vẫn là dữ liệu sinh trắc học; FaceCheck giữ ảnh tới 90 ngày"
