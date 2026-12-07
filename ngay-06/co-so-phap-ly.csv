@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,TOI_THIEU,Không có vị trí đón trả thì không ghép được tài xế và không tính được cước cho chuyến khách đã đặt nên việc này cần để thực hiện hợp đồng; chỉ thu vị trí trong lúc có chuyến và ngừng khi chuyến kết thúc.
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,DONG_Y,DUNG_MUC_DICH,Khách chưa bật ô nhận tiếp thị nên chưa đồng ý; lịch sử chuyến thu để chở khách chứ không phải để quảng cáo; chỉ gửi được khi khách tự bật ô nhận tiếp thị và tắt đi lúc nào cũng được.
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,DONG_Y,TOI_THIEU;DUNG_MUC_DICH,Ô tích sẵn không phải hành động khẳng định nên không tính là đồng ý; danh bạ còn chứa số của người không dùng app và họ chưa hề đồng ý nên chỉ được lấy đúng phần cần thiết.
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,LUAT_KHAC,TOI_THIEU,Có văn bản yêu cầu hợp lệ của cơ quan điều tra theo luật tố tụng; chỉ cung cấp đúng chuyến được yêu cầu chứ không gửi cả lịch sử và phải ghi nhật ký bàn giao.
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,KHONG_CO,DUNG_MUC_DICH,Định giá bảo hiểm là mục đích mới không liên quan tới đặt xe; Luật 91 cấm mua bán dữ liệu cá nhân nên xin đồng ý hay ẩn tên cũng không hợp thức hóa được.
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN;DUNG_MUC_DICH,"Hợp đồng với tài xế đã kết thúc và ""phòng khi cần"" không phải một mục đích cụ thể; ảnh khuôn mặt là dữ liệu sinh trắc học nhạy cảm nên phải xóa khi hết mục đích."
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,THOA_THUAN,TOI_THIEU,Số đã gộp theo quận không còn chỉ ra từng người nếu không truy ngược được; bước gộp chỉ dùng dữ liệu chuyến đã thu để phục vụ điều phối trong dịch vụ.
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,TOI_THIEU,Khách bấm SOS là tình huống khẩn cấp có thể đe dọa tính mạng; chỉ gửi vị trí cho người thân khách đã chỉ định và tự ngừng chia sẻ khi hết SOS.
