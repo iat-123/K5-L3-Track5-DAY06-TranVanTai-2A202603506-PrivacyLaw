@@ -29,5 +29,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @iat-123
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Làm một mình toàn bộ Ngày 6: cơ sở pháp lý cho 8 việc H1–H8 và chấm 4 màn hình đồng ý A–D; bản đồ mục đích cho 9 hệ thống, tìm ra bản sao `file_excel_doi_tac` trong lineage và chỉ ra rằng bản sao trái phép không được dùng để kéo dài hạn xóa của Y02, Y08; khái quát bảng 12 dòng đạt k = 3 và tìm nhóm Quận 3 · nữ · 30–39 vẫn lộ (l = 1); DPIA FaceCheck và SafeScore (10 mũi tên luồng, 7 mục đích, 10 rủi ro, kết luận chấp nhận có điều kiện); bản nháp DPIA cho tính năng Gợi ý điểm đến và mục Ngày 6 của Charter.
+- Điều học được: Bấm "Đồng ý" chưa chắc là đồng ý hợp lệ: phải tự nguyện, cho từng mục đích, biết rõ, có hành động khẳng định và rút lại được; với người phụ thuộc vào nền tảng như tài xế thì đồng ý gần như không thể tự nguyện, nên việc nào cần cho hợp đồng thì dựa vào hợp đồng.
