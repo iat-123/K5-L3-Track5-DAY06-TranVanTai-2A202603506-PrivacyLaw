@@ -8,9 +8,11 @@
 
 Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 6 và capstone Ngày 6 vào cột Phân công.
 
+> **Ghi chú:** Cột "Họ và tên" và "MSSV" của thành viên được điền theo yêu cầu của labcoach, nên khác với hướng dẫn mặc định ở trên (để trống trên fork công khai).
+
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | iat-123 | | | Làm toàn bộ: ba chu trình, Lab 6, capstone Ngày 6 |
+| 1 | iat-123 | Trần Văn Tài | 2A202603506 | Làm toàn bộ: ba chu trình, Lab 6, capstone Ngày 6 |
 
 ## Vai trong ba chu trình và Lab 6
 
